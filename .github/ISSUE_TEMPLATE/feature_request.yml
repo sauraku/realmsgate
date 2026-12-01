@@ -1,0 +1,43 @@
+name: Feature Request
+description: Suggest an improvement, quality-of-life change, accessibility option, or balance tweak
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share an idea for Realmsgate! Tell us what problem it solves or how it improves gameplay.
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Gameplay / Mechanics
+        - Tower / Enemy Balance
+        - UI / Quality of Life
+        - Accessibility
+        - Audio / Visuals
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Goal
+      description: What frustration or opportunity prompted this idea? For balance feedback, include Realm/Level, Difficulty, Wave, and your tower setup.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: How would you like this to work?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context (optional)
+      description: Any screenshots, examples, or alternative ideas.
+    validations:
+      required: false
