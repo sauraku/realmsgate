@@ -28,3 +28,7 @@ Have an idea for a quality-of-life improvement, accessibility option, tower twea
 3. **Never post sensitive information** such as email addresses, payment receipts, or account IDs.
 
 For detailed guidelines, see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Supporting the Project
+
+Realmsgate is built by one developer and ships without ads. If you would like to help keep it that way: **[Feed the monkey on Ko-fi](https://ko-fi.com/sauraku)**.
