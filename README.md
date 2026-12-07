@@ -31,4 +31,4 @@ For detailed guidelines, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Supporting the Project
 
-Realmsgate is built by one developer and ships without ads. If you would like to help keep it that way: **[Feed the monkey on Ko-fi](https://ko-fi.com/sauraku)**.
+Realmsgate is built by one developer, with no forced ads — the only ads are opt-in rewarded ones you choose to watch. If you would like to help keep it that way: **[Feed the monkey on Ko-fi](https://ko-fi.com/sauraku)**.
